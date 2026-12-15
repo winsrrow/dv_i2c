@@ -1,4 +1,16 @@
 `include "base_test.sv"
 
-`include "test_dummy"
-//other tests
+`include "test_dummy.sv"
+`include "test_i2c_rw.sv"
+`include "test_i2c_data.sv"
+`include "test_i2c_ack.sv"
+`include "test_i2c_rw_bit.sv"
+`include "test_i2c_sda_release.sv"
+`include "test_i2c_other_device.sv"
+`include "test_i2c_cut_frame.sv"
+`include "test_i2c_reset.sv"
+`include "test_i2c_freq.sv"
+`include "test_i2c_random.sv"
+`include "test_i2c_random_err.sv"
+`include "test_i2c_start_stop.sv"
+`include "test_i2c_length.sv"
